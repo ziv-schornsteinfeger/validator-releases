@@ -2,10 +2,10 @@
   "schema": 1,
   "version": "0.4.1",
   "major": 4,
-  "sha256": "33bf0379010c107fc290da97b8e3ed3e36b11b79adf0ff3471f7981636df77d1",
-  "size": 19302568,
+  "sha256": "5c5047c14a9dd987d99eb9ece8ee715726a0d809eba05afa797a2bb5d8bc5625",
+  "size": 19356888,
   "gui": {
-    "sha256": "fa9041a2ac147fc92740256f9091723b4f2b6702d37b2df6e39714b75d8de69d",
-    "size": 6975112
+    "sha256": "c88e53f81dab124884f9df53dc104f472bf52c5519754618d8f71d1f37bc8c80",
+    "size": 6978232
   }
 }
